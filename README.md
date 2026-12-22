@@ -4,7 +4,7 @@
 
 An interactive atlas of the open data published by Bulgaria's National Institute of Meteorology and Hydrology (NIMH) at [info.meteo.bg/openData](https://info.meteo.bg/openData/). It is an independent project, not a NIMH product.
 
-**To view it, open `site/index.html` in a browser.** There is no build step and no server.
+**View it at [bbaid.github.io/nimh-dataviz](https://bbaid.github.io/nimh-dataviz/)**, or open `site/index.html` in a browser. There is no build step and no server.
 
 | Section | What it shows |
 |---|---|
@@ -25,6 +25,8 @@ Needs Python 3.10 or later with NumPy.
 python pipeline/fetch.py    # downloads new files into data/raw (first run takes a few minutes)
 python pipeline/build.py    # writes site/data/*.js
 ```
+
+Commit and push the changed files in `site/` to `main` to update the public site.
 
 `build.py monthly`, `daily`, `runoff` or `synop` rebuilds one dataset. On Windows, set `PYTHONUTF8=1` first.
 
