@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bulgaria weather record</title>
+<meta name="claude:search" content="Interactive atlas of Bulgaria's open weather, climate, snow and river data: animated relief maps, station climate profiles, warming and drought analysis, daily rainfall, river flow and decoded 3-hourly observations. White page with red accent, blue-to-red climate stripes and a relief map. Also: climate dashboard, weather data explorer, hydrology map.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23d8232a'/%3E%3Cpath d='M6 20c4-8 7-8 10-3s6 4 10-5' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;600;700;800&family=Sofia+Sans+Condensed:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#overview">Bulgaria weather record</a>
+  <nav class="tabs scroll" id="tabs" aria-label="Sections"></nav>
+</header>
+<main id="main" tabindex="-1"><p class="boot band" id="boot">Loading 65 years of observations…</p></main>
+<footer class="band foot">
+  <p>Observations: National Institute of Meteorology and Hydrology (NIMH), <a href="https://info.meteo.bg/openData/">open data portal</a>, collected <span id="asof"></span>. Unverified operational data; this is an independent visualisation, not a NIMH product.</p>
+  <p>Terrain: AWS Terrain Tiles. River network: HydroRIVERS v1. Borders: Natural Earth. Place coordinates: GeoNames (CC BY 4.0). <a href="#data">Methods and quality checks</a></p>
+</footer>
+<div id="tip" role="status" hidden></div>
+<script>window.NIMH = {};</script>
+<script src="vendor/d3-7.9.0.min.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/core.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/map.js"></script>
+<script src="js/views/overview.js"></script>
+<script src="js/views/atlas.js"></script>
+<script src="js/views/station.js"></script>
+<script src="js/views/change.js"></script>
+<script src="js/views/rain.js"></script>
+<script src="js/views/rivers.js"></script>
+<script src="js/views/weather.js"></script>
+<script src="js/views/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
